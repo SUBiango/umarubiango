@@ -1,5 +1,17 @@
 [
   {
+    "number": 5,
+    "slug": "useful-is-not-worth-paying-for",
+    "title": "A Competition Made Me Think of Doli as a Product",
+    "date": "2026-11-06",
+    "excerpt": "Doli V1 has been running on staging for a couple of weeks, and I've been using it myself. It works, and I find it genuinely useful.",
+    "tags": [
+      "product",
+      "ai",
+      "strategy"
+    ]
+  },
+  {
     "number": 4,
     "slug": "the-ai-assistant-i-want-to-build",
     "title": "The AI Assistant I Want To Build",
